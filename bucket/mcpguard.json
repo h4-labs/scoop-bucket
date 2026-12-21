@@ -1,0 +1,21 @@
+{
+    "version": "0.3.1",
+    "description": "Zero-dependency MCP security scanner with SARIF 2.1.0 output",
+    "homepage": "https://github.com/h4-labs/mcpguard",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/h4-labs/mcpguard/releases/download/v0.3.1/mcpguard_v0.3.1_windows_amd64.exe#/mcpguard.exe",
+            "hash": "36b7a70ea97001672ec2bbe4848335cbcdf624c3c78f4b2706ccb684c81f1e8c"
+        }
+    },
+    "bin": "mcpguard.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/h4-labs/mcpguard/releases/download/v$version/mcpguard_v$version_windows_amd64.exe#/mcpguard.exe"
+            }
+        }
+    }
+}
