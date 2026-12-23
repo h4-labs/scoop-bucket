@@ -1,12 +1,12 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Pure-Go Electron fuse wire and app.asar security auditor with SARIF 2.1.0 output",
   "homepage": "https://github.com/h4-labs/asar-census",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/h4-labs/asar-census/releases/download/v0.2.2/asar-census_v0.2.2_windows_amd64.exe#/asar-census.exe",
-      "hash": "628071e8234d7656c532fbcfc8779d290f79329ac4772b424fdea41b20950188"
+      "url": "https://github.com/h4-labs/asar-census/releases/download/v0.2.3/asar-census_v0.2.3_windows_amd64.exe#/asar-census.exe",
+      "hash": "bfa3b6dd877a5b8456f98dda3d7b60bbe26c3f26f58d69212ef9c4ea05d1470e"
     }
   },
   "bin": "asar-census.exe",
