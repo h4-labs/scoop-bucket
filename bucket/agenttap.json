@@ -1,12 +1,12 @@
 {
-  "version": "0.7.4",
+  "version": "0.7.5",
   "description": "Offline MCP config scanner and inline runtime security proxy",
   "homepage": "https://github.com/h4-labs/agenttap",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/h4-labs/agenttap/releases/download/v0.7.4/agenttap_v0.7.4_windows_amd64.exe#/agenttap.exe",
-      "hash": "c77c98c0c6212911eebbb510f9db4e1db6ae6e146f57442048ec5f6cc478e973"
+      "url": "https://github.com/h4-labs/agenttap/releases/download/v0.7.5/agenttap_v0.7.5_windows_amd64.exe#/agenttap.exe",
+      "hash": "d5ff51854c66d85651084aa072a3085b8fa1ca8b8c64dc490d914d89a899982f"
     }
   },
   "bin": "agenttap.exe",
