@@ -1,12 +1,12 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Pure-Go local dual-graph evidence workbench composing DFIR and audit CLIs over SQLite WAL",
   "homepage": "https://github.com/h4-labs/casegraph",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/h4-labs/casegraph/releases/download/v0.5.0/casegraph_0.5.0_windows_amd64.exe#/casegraph.exe",
-      "hash": "4aa4b1d01b6c7c03c06b34a4d7d42859c77d0dca0356121598a4dff535615fc0"
+      "url": "https://github.com/h4-labs/casegraph/releases/download/v0.5.1/casegraph_0.5.1_windows_amd64.exe#/casegraph.exe",
+      "hash": "c49c6edeb78b016485a0341bb08cb56983212a6c4a8bf862fe052e01772005cd"
     }
   },
   "bin": "casegraph.exe",
