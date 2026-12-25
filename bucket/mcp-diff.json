@@ -1,18 +1,22 @@
 {
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "Zero-dependency pure-Go MCP registry, local config, and tools/list drift auditor (SARIF 2.1.0)",
   "homepage": "https://github.com/h4-labs/mcp-diff",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/h4-labs/mcp-diff/releases/download/v0.3.1/mcp-diff_v0.3.1_windows_amd64.exe#/mcp-diff.exe",
-      "hash": "eeab017cd0681a98fdbe851c38fd0a0291ddbcbe3ad843eeb37a44c0d45a3c50",
+      "url": "https://github.com/h4-labs/mcp-diff/releases/download/v0.4.0/mcp-diff_v0.4.0_windows_amd64.exe#/mcp-diff.exe",
+      "hash": "dea7930c0bddea8dac356df40c5ef2ad8f8556f9d6f776192349091efcaef33c",
       "bin": [
         [
           "mcp-diff_v0.3.0_windows_amd64.exe",
           "mcp-diff"
         ]
       ]
+    },
+    "arm64": {
+      "url": "https://github.com/h4-labs/mcp-diff/releases/download/v0.4.0/mcp-diff_v0.4.0_windows_arm64.exe#/mcp-diff.exe",
+      "hash": "28834d37d3704f22522958d78d9aabd2526cc0cad7e28640f5a11c2ebd0dc302"
     }
   }
 }
