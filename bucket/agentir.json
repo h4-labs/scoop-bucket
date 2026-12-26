@@ -1,16 +1,16 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "description": "Offline DFIR collector and SQLite/WAL carver for AI coding agents",
   "homepage": "https://github.com/h4-labs/agentir",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/h4-labs/agentir/releases/download/v0.9.0/agentir_v0.9.0_windows_amd64.exe#/agentir.exe",
-      "hash": "cd6a0c2303a21c98bc2670f1771360e685dd0acc4e8b50031e21f0d1fafb3af6"
+      "url": "https://github.com/h4-labs/agentir/releases/download/v0.10.0/agentir_v0.10.0_windows_amd64.exe#/agentir.exe",
+      "hash": "313732a632797b31ad27315f4cda5cfe308dc5b5d889db9b33cb65dd67e221eb"
     },
     "arm64": {
-      "url": "https://github.com/h4-labs/agentir/releases/download/v0.9.0/agentir_v0.9.0_windows_arm64.exe#/agentir.exe",
-      "hash": "419186da36502bdbc3679398c2fa745b111863ecfb284e044d2b532c3741b8e4"
+      "url": "https://github.com/h4-labs/agentir/releases/download/v0.10.0/agentir_v0.10.0_windows_arm64.exe#/agentir.exe",
+      "hash": "609df2df797a9b537ab79b488fe8eb0976aa9acbfb7192449932226b6f1ee5fd"
     }
   },
   "bin": "agentir.exe",
