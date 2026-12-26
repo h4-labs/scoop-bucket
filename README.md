@@ -11,7 +11,7 @@ scoop install h4-labs/bundletrace h4-labs/agentir h4-labs/agenttap h4-labs/asar-
 
 | Manifest | Version | License | Description |
 |---|---|---|---|
-| `bundletrace` | `0.2.0` | Apache-2.0 | Offline deterministic Rust (`oxc`) analyzer for JS bundles, ASAR, VSIX/CRX, and HAR |
+| `bundletrace` | `0.3.0` | Apache-2.0 | Offline deterministic Rust (`oxc`) analyzer for JS bundles, ASAR, VSIX/CRX, and HAR |
 | `agentir` | `0.9.0` | MIT | Offline DFIR collector and SQLite/WAL carver for 19 AI coding agents |
 | `agenttap` | `0.8.0` | Apache-2.0 | Offline MCP config scanner and inline runtime security proxy |
 | `casegraph` | `0.9.0` | MIT | Local SQLite WAL dual-graph evidence workbench |
