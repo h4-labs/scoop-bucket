@@ -1,12 +1,12 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "description": "Offline deterministic Rust (oxc) analyzer for JS bundles, Electron binaries, ASAR, VSIX/CRX, and HAR",
   "homepage": "https://github.com/h4-labs/bundletrace",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/h4-labs/bundletrace/releases/download/v0.15.0/bundletrace-v0.15.0-x86_64-pc-windows-msvc.zip",
-      "hash": "3172c8d334d49aebdc6379e9b22ecc5072e59fd61626315aad2d225e2c4ec505"
+      "url": "https://github.com/h4-labs/bundletrace/releases/download/v0.16.0/bundletrace-v0.16.0-x86_64-pc-windows-msvc.zip",
+      "hash": "0405df8b76cab8b5f61f758dd65306e0c5a564fa20724b1fc154c350a9a9d43e"
     }
   },
   "bin": "bundletrace.exe",
