@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-execution static capability auditor and caplock.json drift gate for Rust build.rs and proc-macro crates",
   "homepage": "https://github.com/h4-labs/capguard",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/h4-labs/capguard/releases/download/v0.1.0/capguard-v0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": "4586489e3fa24cc743ef5aae63abfe84b146137d96befd85bb8c6a2ac6b3883f"
+      "url": "https://github.com/h4-labs/capguard/releases/download/v0.1.1/capguard-v0.1.1-x86_64-pc-windows-msvc.zip",
+      "hash": "de3ef138713bd9221bcacf7e286ffeee2ad5dc34a7e6b1f24fdaaaaaf2489dc7"
     }
   },
   "bin": [
